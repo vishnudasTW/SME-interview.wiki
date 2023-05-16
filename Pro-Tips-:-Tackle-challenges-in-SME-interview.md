@@ -23,3 +23,10 @@ Don’t be a silent listener. If the discussion is getting diverted or you are n
 
 ## 6.Prepare notes and record the session
 Make a habit of noting down important points discussed during the interview. If you are interviewing the SMEs online, record the session. This will help you not to miss any important information and you can use this for document preparation
+
+
+
+
+[#SMEinterview](https://www.linkedin.com/feed/hashtag/smeinterview) [#documentation](https://www.linkedin.com/feed/hashtag/documentation) [#technicalwriter](https://www.linkedin.com/feed/hashtag/technicalwriter) [#technicalwriting](https://www.linkedin.com/feed/hashtag/technicalwriting) [#SME](https://www.linkedin.com/feed/hashtag/sme) [#challenge](https://www.linkedin.com/feed/hashtag/challenge) [#productivityimprovement](https://www.linkedin.com/feed/hashtag/productivityimprovement) [#subjectmatterexpert](https://www.linkedin.com/feed/hashtag/subjectmatterexpert)
+
+
