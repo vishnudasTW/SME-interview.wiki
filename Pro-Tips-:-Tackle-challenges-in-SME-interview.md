@@ -1,6 +1,9 @@
 When it comes to technical documentation, SMEs are one of the major source of information for documentation specialists. Interviewing SMEs and gathering the needed information is always challenging without proper planning and preparation.
 
-> Here are some tips to effectively interview SMEs for the documentation needs.
+![image](https://github.com/vishnudasTW/SME-interview/assets/92569350/41737cb5-ead6-4040-9f24-60ec70755968)
+
+
+Here are some tips to effectively interview SMEs for the documentation needs.
 
 ## 1.Setting goals
 
